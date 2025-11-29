@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>SCAREFACE • Link Page</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Anton&family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    margin:0; padding:0;
+    font-family:'Poppins',sans-serif;
+    overflow:hidden;
+    background:black;
+}
+
+/* Overlay avant clic - écran noir */
+#overlay {
+    position:fixed; top:0; left:0; right:0; bottom:0;
+    background: rgba(0,0,0,1);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:2em;
+    cursor:pointer;
+    z-index:10;
+}
+
+/* Conteneur du background flou */
+#background-blur {
+    position:fixed; top:0; left:0; width:100%; height:100%;
+    background: url('lion-red-aesthetic-3840x2160-18343.jpg') no-repeat center center;
+    background-size: cover;
+    filter: blur(50px); /* flou initial */
+    transition: filter 1s ease;
+    z-index:0;
+}
+
+/* Contenu principal */
+#main-content {
+    position:relative;
+    width:100%; height:100vh;
+    display:flex; flex-direction:column; align-items:center;
+    z-index:1;
+    opacity:0; /* caché avant clic */
+    transition: all 1s ease;
+}
+
+/* Grand titre avec dégradé noir 45% -> blanc -> rouge */
+.top-title {
+    margin-top:50px;
+    font-size:36px;
+    font-weight:700;
+    text-align:center;
+    line-height:1.2;
+    background: linear-gradient(to right, rgba(0,0,0,0.45) 0%, white 70%, red 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: titleGlow 2s infinite alternate;
+}
+@keyframes titleGlow {
+    0% { text-shadow:0 0 5px rgba(0,0,0,0.2);}
+    100% { text-shadow:0 0 15px rgba(0,0,0,0.5);}
+}
+
+/* Conteneur centré */
+.center-container {
+    margin-top: 50px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:2cm;
+}
+
+/* Logo avec animation moderne */
+.avatar-container {
+    position:relative;
+}
+.avatar {
+    width:150px; height:150px;
+    border-radius:50%;
+    border:4px solid red;
+    box-shadow:0 0 20px red,0 0 40px white;
+    transition: all 0.5s ease;
+}
+.avatar-container::after {
+    content:'';
+    position:absolute;
+    top:-10px; left:-10px;
+    width:170px; height:170px;
+    border-radius:50%;
+    border:3px solid rgba(255,255,255,0.5);
+    box-shadow:0 0 40px red,0 0 60px white;
+    animation: modernRotate 4s linear infinite;
+}
+@keyframes modernRotate {
+    0%{transform: rotate(0deg) scale(1);}
+    50%{transform: rotate(180deg) scale(1.05);}
+    100%{transform: rotate(360deg) scale(1);}
+}
+
+/* Pseudo SCAREFACE / IS BACK / MADAFAKE avec gradient */
+.pseudo {
+    font-family:'Orbitron', sans-serif;
+    text-align:center;
+    font-size:50px;
+    background: linear-gradient(to right, rgba(0,0,0,0.45) 0%, white 70%, red 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.5s ease;
+}
+.pseudo .line {
+    display:block;
+    margin:5px 0;
+}
+.pseudo:hover {
+    background: linear-gradient(to top, rgba(0,0,0,0.45) 0%, white 70%, red 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Icônes sociales */
+.icons {
+    display:flex; gap:30px; justify-content:center;
+}
+.icons a {
+    display:flex; justify-content:center; align-items:center;
+    width:60px; height:60px;
+    background:black; border-radius:15px; color:white; font-size:28px;
+    text-decoration:none; box-shadow:0 0 10px red; transition:0.3s;
+}
+.icons a:hover { transform: scale(1.3); box-shadow:0 0 30px white,0 0 40px red; }
+
+/* Audio masqué */
+audio { display:none; }
+
+</style>
+</head>
+<body>
+
+<div id="overlay">Clique pour entrer</div>
+<div id="background-blur"></div>
+
+<div id="main-content">
+    <div class="top-title">KANRBE7 EVERYDAY KATKHSER EVERYDAY<br>JA L CAUCHEMAR LI MAYMKNCH T EVITEH</div>
+
+    <div class="center-container">
+        <div class="avatar-container">
+            <img class="avatar" src="WhatsApp Image 2025-11-29 at 19.07.12.jpeg" alt="Avatar">
+        </div>
+
+        <div class="pseudo">
+            <span class="line">SCAREFACE</span>
+            <span class="line">IS BACK</span>
+            <span class="line">MADAFAKE</span>
+        </div>
+
+        <div class="icons">
+            <a href="https://open.spotify.com/user/31ik5agvrrqzvbt4vocivin5uevq?si=948ff108a08a40f3" target="_blank"><i class="fab fa-spotify"></i></a>
+            <a href="https://www.tiktok.com/@scarefface_v2?_r=1&_t=ZS-91oFey63XXz" target="_blank"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.instagram.com/mahdi__med1?igsh=MTFjYmE1NWJybWkzcw==" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://x.com/Mscarfacex1" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://discord.com/channels/1377587702630846464/1377587703780081816" target="_blank"><i class="fab fa-discord"></i></a>
+        </div>
+    </div>
+
+    <audio id="bg-music" loop>
+        <source src="Fat Mizzo - KURT.mp3" type="audio/mpeg">
+    </audio>
+</div>
+
+<script>
+const overlay = document.getElementById('overlay');
+const main = document.getElementById('main-content');
+const background = document.getElementById('background-blur');
+const music = document.getElementById('bg-music');
+
+overlay.addEventListener('click', ()=>{
+    overlay.style.display='none';
+    main.style.opacity='1';
+    background.style.filter='blur(10px)'; // blur réduit après clic
+    music.play();
+});
+</script>
+
+</body>
+</html>
